@@ -1,3 +1,4 @@
+server = app.server
 """
 Group 6 Student Food Spending & Cafeteria Use Dashboard (SEN 381 Data Science Projects).
 
